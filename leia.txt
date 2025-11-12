@@ -1,0 +1,15 @@
+opa man, essa tela quiz ai foi feita por mim @TXT_JPGI1 , e ela ta quase pronta pra uso, agora vc precisa add um checkout pra receber os pix dos frentes entt recomendo usanr o checkout do vegas e do cash time
+vou deixar os link aq em baixo para vcs
+
+
+vegas: https://www.vegacheckout.com.br/
+
+casht time pay: https://www.cashtime.com.br/
+
+lembrando os produtos nao tem preço entt vcs vão add so o valor do frete ate a casa do bico
+
+
+para adicionar os checkout vcs vão no php checkout.php e vão adicionar de acordo de cada produto
+
+
+foi soltada para os membros VIP da haven
